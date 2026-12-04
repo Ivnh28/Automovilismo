@@ -1,0 +1,155 @@
+header {
+    box-sizing: content-box;  /* Ajusta el ancho del header a un 40% del de la ventana */
+    height: auto;
+    width: 40vw;
+    margin: 10px auto;   /* Da un margen superior de 10px y centra el header */
+    padding: 10px 10px;   /* Da un margen del contenido al borde */
+    text-align: center;  /* Centra el texto dentro del header */
+}
+header p {
+    color: white;  /* Cambia de color el texto de los párrafos dentro del header */
+}
+body {
+    background-image: url(fondo1.png);  /* Establece una imagen de fondo */
+    background-attachment: fixed;      /* Fija la imagen de fondo para que no se desplace junto con el contenido*/
+    background-size: cover;      /* Hace que la imagen cubra todo el fondo */
+}
+h1 {
+    font-family: "Redaction", serif;   /* Da una fuente a los títulos h1 */
+    font-weight: 900;   /* Hace los títulos h1 más gruesos */
+    font-style: italic;   /* Cambia el estilo de la fuente */
+    font-size: 43px;   /* Cambia el tamaño de las letras */
+    color: rgb(19, 139, 155);  /* Cambia de color los títulos h1 */
+    text-transform: uppercase;   /* Pone los títulos h1 en mayúsculas */
+    text-shadow: 2.5px 2.5px 3px #2ec9dd;  /* Da un sombreado a los títulos h1 */
+}
+nav {
+    box-sizing: content-box;  /* Ajusta el ancho del Índice a un 60% del de la ventana */
+    height: auto;
+    width: 60vw;
+    margin: 20px auto;   /* Da un margen inferior de 20px y centra el Índice */
+    margin-top: 40px;   /* Da un margen superior de 40px para separarlo más del header */
+    padding: 20px 15px;  /* Da un margen del contenido al borde */
+    border-style: solid;  /* Crea un borde de línea continua */
+    border-width: 2.5px;  /* Le da un grosor al borde de 2.5px */
+    background-color: rgb(240, 167, 98);  /* Cambia de color el fondo del Índice */
+    opacity: 0.85; /* Hace más transparente el Índice */
+}
+h2, h3, h4 {
+    font-family: "Redaction", serif;  /* Da una fuente a los títulos h2, h3 y h4 */
+    font-weight: 700;    /* Da a los títulos h2, h3 y h4 un grosor menor que los h1 */
+    font-style: normal;  /* Deja el estilo de la fuente en normal */
+    text-align: center; /* Centra los títulos h2, h3 y h4 */
+}
+h2 {
+    font-size: xx-large;  /* Cambia el tamaño de las letras de los títulos h2, para ser más pequeños que el h1 */
+    line-height: 40px;    /* Aumenta en interlineado en los títulos h2 */
+    text-transform: uppercase;  /* Pone los títulos h2 en mayúsculas */
+    text-decoration: underline double #404040; /* Subraya los títulos h2 con doble línea y ese color */
+    text-decoration-thickness: 2px;  /* Cambia el grosor de la decoración, en este caso del subrayado */
+}
+h3 {
+    font-size: x-large;  /* Cambia el tamaño de las letras de los títulos h3, para ser más pequeños que el h2 */
+    font-style: oblique;  /* Cambia el estílo de la fuente */
+    line-height: 35px;   /* Aumenta el interlineado en los títulos h3, pero los hace menor que en los h2 */
+}
+h4 {
+    font-size: large;   /* Cambia el tamaño de las letras de los títulos h4, para ser más pequeños que el h3 */
+    line-height: 35px;  /* Aumenta el interlineado en los títulos h3, pero los hace menor que en los h2 */
+}
+p, li {
+    font-family: Arial, Helvetica, sans-serif; /* Da una fuente a los párrafos y elementos de listas */
+    font-weight: normal;   /* Da a los párrafos y elementos de listas un grosor de fuente normal, para que sea menor que los títulos */
+    font-style: normal;   /* Deja el estilo de la fuente en normal */
+    color: #404040;   /* Cambia de color las letras de los párrafos y elementos de listas */
+}
+#autor {
+    box-sizing: content-box;  /* Ajusta el ancho del apartado Autor a un 60% del de la ventana */
+    height: auto;
+    width: 60vw;
+    margin: 20px auto;   /* Da un margen inferior y superior de 20px y centra el apartado del Autor */
+    padding: 20px 15px;   /* Da un margen del contenido al borde */
+    border-style: dashed; /* Crea un borde de línea discontinua */
+    border-width: 2.5px;  /* Le da un grosor al borde de 2.5px */
+    background-color: rgb(240, 167, 98);  /* Cambia de color el fondo del apartado Autor */
+    opacity: 0.85;   /* Hace más transparente el apartado del Autor */
+}
+#intro {
+    box-sizing: border-box;  /* Ajusta el ancho del apartado Introducción a un 65% del de la ventana */
+    height: auto;
+    width: 65vw;
+    margin: 30px auto;  /* Da un margen inferior y superior de 30px y centra el apartado de la Introducción */
+    padding: 20px 50px;  /* Da un margen del contenido al borde */
+    border-style: solid;  /* Crea un borde de línea continua */
+    border-width: 2.5px;  /* Le da un grosor al borde de 2.5px */
+    text-align: justify;   /* Alinea el texto justificado */
+    text-indent: 20px;    /* Da una sangría de 20px */
+    line-height: 25px;    /* Ajusta el interlineado, siendo menor que el de los títulos */
+    background-color: rgb(240, 167, 98);  /* Cambia de color el fondo del apartado Introducción */
+    opacity: 0.95;   /* Hace más transparente el apartado de la Introducción, pero menos que el de el Índice y el del Autor */
+}
+article {
+    box-sizing: border-box;  /* Ajusta el ancho de los articles a un 65% del de la ventana */
+    height: auto;
+    width: 65vw;
+    margin: 30px auto;   /* Da un margen inferior y superior de 30px y centra los article */
+    padding: 20px 50px;   /* Da un margen del contenido al borde */
+    border-style: solid;  /* Crea un borde de línea continua */
+    border-width: 2.5px;  /* Le da un grosor al borde de 2.5px */
+    text-align: justify;  /* Alinea el texto justificado */
+    text-indent: 20px;    /* Da una sangría de 20px */
+    line-height: 25px;    /* Ajusta el interlineado, siendo menor que el de los títulos */
+    background-color: rgb(240, 167, 98);  /* Cambia de color el fondo de los article */
+    opacity: 0.95;   /* Hace más transparente los article, pero menos que el de el Índice y el del Autor */
+}
+figure {
+    position: relative;  /* Establece la posición relativa para poder moverlo */
+    left: 20%;   /* Separa el figure del borde un 20% del ancho de la caja */
+    padding: 0;  /* Fija el padding en 0 */
+    margin: 0;  /* Fija el margen en 0 */
+    box-sizing: content-box; /* Ajusta el ancho del figure a un 60% de la caja que lo contiene */
+    height: auto;
+    width: 60%;
+}
+img {
+    position: relative;  /* Establece la posición relativa para poder moverlo */
+    top: 0;    /* Coloca la imagen pegada al borde superior del figure */
+    left: 0;   /* Coloca la imagen pegada al borde izquierdo del figure */
+    box-sizing: content-box; /* Ajusta el tamaño de la foto para que se muestre en el 100% del ancho del figure */
+    height: auto;
+    width: 100%;
+    display: block;  /* La imagen se muestra como un elemento de bloque, lo que permite modificar sus dimensiones facilmente */
+}
+#saludo {
+    font-size: 20px; /* Aumenta el tamaño de las letras del saludo */
+}
+button{
+    position: fixed;  /* Cambia la posición del botón a abajo a la derecha */
+    bottom: 1%;
+    right: 1%;
+    color: black;  /* Pone las letras en color negro */
+    background-color: white; /* Pone el fondo en color blanco */
+}
+.bodyAlternativo {
+    background-image: url(fondo2.png); /* Cambia la imagen de fondo a fondo2 */
+    background-attachment: fixed;   /* Fija la imagen de fondo para que no se desplace junto con el contenido */
+    background-size: cover;  /* Hace que la imagen cubra todo el fondo */
+}
+.botonAlternativo {
+    color: white;  /* Cambia el color de las letras a blanco */
+    background-color: black; /* Cambia el color de fondo a negro */
+}
+article.modo-oscuro, #intro.modo-oscuro, #autor.modo-oscuro, nav.modo-oscuro {
+    background-color: #404040; /* Cambia el color de fondo de las cajas */
+}
+h2.modo-oscuro{
+    color: white;  /* Cambia el color de los títulos h2 */
+    text-decoration: underline double #c0caf3; /* Subraya los títulos h2 con doble línea y ese color */
+
+}
+h3.modo-oscuro, h4.modo-oscuro {
+    color: white; /* Cambia el color de las letras de los títulos h3 y h4 */
+}
+p.modo-oscuro, li.modo-oscuro, a.modo-oscuro, figcaption.modo-oscuro {
+    color: rgb(216, 217, 217); /* Cambia el color de las letras de los párrafos, elementos de listas, enlaces y pie de fotos */
+}

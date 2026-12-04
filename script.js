@@ -13,7 +13,7 @@ entrada.addEventListener("input", function() {
         saludo.innerText = "";
     }
     else {
-    saludo.innerText = "Hola " + entrada.value + ", bienvenido."; // Saluda con el texto escrito en el cuadro como nombre
+    saludo.innerText = "Hola " + entrada.value + ", bienvenid@."; // Saluda con el texto escrito en el cuadro como nombre
     }
 });
 
